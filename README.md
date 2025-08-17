@@ -1,3 +1,9 @@
+# ENS Notifier
+
+## Not Working
+
+After entering their wallet, will automatically alert user when ENS domain they own is about to expire. User can specify email and/or Telegram. Calendar alerts on the ENS website are insufficient because they don't detect new domains register after the calendar invite is created.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
